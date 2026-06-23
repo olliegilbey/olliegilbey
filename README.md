@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3500&pause=1000&color=A0A0A0&center=true&width=700&height=50&lines=Hello%2C+World.+I'm+Ollie)](https://ollie.gg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3500&pause=1000&color=A0A0A0&center=false&width=480&height=45&lines=Hello%2C+World.+I'm+Ollie)](https://ollie.gg)
 
 Something of a Hacker-Strategist and Technical Translator, sitting on the bleeding edge of agentic workflows and an ever-changing landscape.
 
