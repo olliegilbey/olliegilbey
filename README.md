@@ -6,4 +6,4 @@ Worked professionally with GPT-2 back in 2019, and ever more excited to keep bui
 
 Check out **[Nalu](https://nalu.ollie.gg)**, a little side project: Duolingo for Anything.
 
-🌐 [ollie.gg](https://ollie.gg) · 💼 [LinkedIn](https://linkedin.com/in/olliegilbey)
+🌐 [ollie.gg](https://ollie.gg) · [LinkedIn](https://linkedin.com/in/olliegilbey)
