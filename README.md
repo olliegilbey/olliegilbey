@@ -2,7 +2,7 @@
 
 Something of a Hacker-Strategist and Technical Translator, sitting on the bleeding edge of agentic workflows and the ever‑changing landscape.
 
-Worked professionally with GPT-2 back in 2019, and ever more excited to keep building with LLMs, helping teams implement AI effectively, and discovering what's next.
+Worked professionally with GPT-2 back in 2019, and always excited to be building more with LLMs, helping teams implement AI effectively, and discovering what's next.
 
 Check out **[Nalu](https://nalu.ollie.gg)**, a little side project: Duolingo for Anything.
 
